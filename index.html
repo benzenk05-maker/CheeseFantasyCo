@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191916">
+<meta name="description" content="Cheese League fantasy football standings, scores, and playoff race.">
+<title>Cheese League | Fantasy Football</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="mast"><div class="wrap bar"><a class="brand" href="#home"><span class="logo" aria-hidden="true">🧀</span><span>CHEESE<br>LEAGUE</span></a><nav aria-label="League navigation"><a href="#home">Overview</a><a href="#standings">Standings</a><a href="#scores">Matchups</a><a href="#playoffs">Playoffs</a></nav><span class="season">2026 SEASON</span></div></header>
+<main class="wrap" id="main">
+<section id="home" data-page>
+<div class="hero"><div class="hero-copy"><p class="eyebrow">FANTASY FOOTBALL / 2026</p><h1>THE CHEESE<br>LEAGUE<span>.</span></h1><p class="hero-note">Ten teams. Six playoff spots. One week left.</p><a class="cta" href="#playoffs">See the playoff race</a></div><div class="hero-art" aria-hidden="true"><div class="field"></div><div class="ball"><i></i></div></div></div>
+<div class="overview"><section class="panel"><div class="section-head"><div><p class="eyebrow">AFTER WEEK 13</p><h2>League standings</h2></div><a class="text-link" href="#standings">Full standings</a></div><div id="summary-standings"></div></section>
+<aside class="side"><section class="panel scores"><div class="section-head"><div><p class="eyebrow">WEEK 13</p><h2>Scoreboard</h2></div><span class="pill">FINAL</span></div><div id="summary-scores"></div><a class="text-link all-scores" href="#scores">View all matchups</a></section><section class="spotlight"><p class="eyebrow">WEEK 13 HIGH SCORE</p><strong>169.12</strong><p>The Cheese People</p></section></aside></div></section>
+<section id="standings" data-page hidden><div class="page-head"><p class="eyebrow">AFTER WEEK 13</p><h1>Standings</h1><p>Record determines rank. Season points for breaks ties.</p></div><div class="panel" id="full-standings"></div></section>
+<section id="scores" data-page hidden><div class="page-head"><p class="eyebrow">WEEK 13 RESULTS</p><h1>Matchups</h1><p>Final scores from all five Cheese League games.</p></div><div id="full-scores" class="match-grid"></div></section>
+<section id="playoffs" data-page hidden><div class="page-head"><p class="eyebrow">AFTER WEEK 13</p><h1>Playoff race</h1><p>Six teams advance. One regular-season week remains.</p></div><div class="race"><section class="panel"><div class="section-head"><h2>Current playoff positions</h2></div><div id="seeds"></div></section><section class="panel"><div class="section-head"><h2>Outside the cutoff</h2></div><div id="bubble"></div></section></div><div class="race-note"><h2>29.28 points at the cut</h2><p>Miles The Mouse and The Cheese People are both 6–7. If they finish with the same record, The Cheese People must outscore Miles by more than 29.28 in Week 14 to pass them on points for.</p></div></section>
+</main>
+<footer class="wrap footer"><strong>Cheese League</strong><span>League snapshot through Week 13 · Scores from ESPN</span></footer>
+<dialog id="team-dialog" aria-labelledby="team-title"><form method="dialog"><button class="close" aria-label="Close team details">×</button></form><div id="team-detail"></div></dialog>
+</body></html>
